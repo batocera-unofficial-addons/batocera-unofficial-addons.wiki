@@ -17,6 +17,7 @@ Amazon Luna can be installed via **Batocera Unofficial Add-Ons (BUA)**. To insta
 2. Locate **Amazon Luna** in the game list and launch it.
 3. Sign in with your **Amazon account**.
 4. Select a game from the Luna library and start playing.
+
 *Note: If you are located outside of the USA, a banner may appear asking if you want to change the store. **Do not change the store**, as this will prevent Luna from working. Simply close the banner and proceed.*
 
 ## **⚙️ Configuration**
