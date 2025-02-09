@@ -12,11 +12,15 @@ FreeJ2ME can be installed via **Batocera Unofficial Add-Ons (BUA)**. To install:
 4. Once installed, FreeJ2ME will be available in your game list.
 
 ## **🎮 How to Play**
-1. After installation, navigate to the **Ports** section.
-2. Locate **FreeJ2ME** in the game list and launch it.
-3. Load a Java ME game by selecting a `.jar` file.
-4. Configure controls and graphics settings as needed.
-5. Enjoy classic Java mobile games on your system.
+
+Java games will appear in the **Java menu** in Batocera automatically when placed in `/userdata/roms/j2me`.
+
+1. Place your J2ME `.jar` game files in `/userdata/roms/j2me`.
+2. Update the game list from the Batocera menu.
+3. Navigate to the **Java** menu in Batocera.
+4. Select and launch your desired Java ME game.
+5. Configure controls and graphics settings as needed.
+
 
 ## **⚙️ Configuration**
 - **Controls**: Supports keyboard, touchscreen, and gamepad inputs.
