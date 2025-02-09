@@ -40,7 +40,6 @@ This repository includes various add-ons to enhance your Batocera experience. Cl
 - [Arcade Manager](ArcadeManager.md)
 - [Brave](Brave.md)
 - [Chrome](Chrome.md)
-- [Conty](Conty.md)
 - [Crunchyroll](Crunchyroll.md)
 - [Custom Wine](CustomWine.md)
 - [Disney Plus](DisneyPlus.md)
