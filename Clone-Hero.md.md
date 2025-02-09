@@ -17,7 +17,7 @@ Clone Hero can be launched from either **Ports** or **F1 Applications**.
 1. After installation, navigate to the **Ports** section or **F1 Applications**.
 2. Locate **Clone Hero** in the game list and launch it.
 3. Use a compatible controller or keyboard to play.
-4. Load custom songs from the `/userdata/music/CloneHero/Songs` directory.
+4. Load custom songs from the `/userdata/system/add-ons/clonehero/Songs` directory.
 
 ## **⚙️ Configuration**
 - **Controls**: Supports Guitar Hero controllers and keyboards.
