@@ -1,6 +1,6 @@
 # **Luanti Add-On Guide**
 
-![Luanti](https://www.luanti.org/wp-content/uploads/2023/07/luanti-platform.jpg)
+![Luanti](https://s.cafebazaar.ir/images/upload/screenshot/net.minetest.minetest-b3124f4e-2d80-4f98-8321-ae1d1af47e20.png?x-img=v1/resize,h_600,lossless_false/optimize)
 
 **Luanti** is an interactive **educational and gaming platform** that integrates blockchain technology for a **decentralized learning and entertainment experience**. It provides a variety of tools for content creators, educators, and developers to **build interactive applications** that support **token-based rewards, asset ownership, and decentralized governance**.
 
