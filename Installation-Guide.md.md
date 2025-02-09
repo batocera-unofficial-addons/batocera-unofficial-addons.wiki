@@ -4,6 +4,6 @@
 ## 📥 How to Install Add-Ons
 1. Ensure your device is connected to WiFi!
 2. Open Xterm or alternatively connect to your device via SSH.
-3. Type in the following command; `curl -L bit.ly/BUAinstaller | bash`#
+3. Type in the following command; `curl -L bit.ly/BUAinstaller | bash`
 4. Hit enter!
 5. Done. Enjoy!
