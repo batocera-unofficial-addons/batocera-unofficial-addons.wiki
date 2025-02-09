@@ -28,7 +28,7 @@ Parsec can be installed via **Batocera Unofficial Add-Ons (BUA)**. To install:
 ## **🛠️ Troubleshooting**
 | Issue | Solution |
 |-------|---------|
-| Parsec not launching | Re-run the installer and check for missing dependencies. |
+| Parsec not launching | Re-run the installer, check the troubleshooting guide if issues persist. |
 | High latency | Use a wired connection and lower streaming quality settings. |
 | Controller not recognized | Configure input settings in the Parsec client. |
 | Connection issues | Ensure firewall settings allow Parsec network traffic. |
