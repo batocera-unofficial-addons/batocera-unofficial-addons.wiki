@@ -7,9 +7,8 @@ Welcome to the *Batocera Unofficial Add-Ons* wiki! This project provides additio
 
 ### 📁 Wiki Contents
 - [Installation Guide](Installation-Guide.md)
-- [Available Add-Ons](Available-Add-Ons.md)
+- [Add-Ons Guides](Add-Ons.md)
 - [Compatibility](Compatibility.md)
-- [How to Use Add-Ons](How-to-Use-Add-Ons.md)
 - [Troubleshooting](Troubleshooting.md)
 - [Community & Support](Community-and-Support.md)
 - [Contributing](Contributing.md)
