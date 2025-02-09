@@ -29,7 +29,7 @@ Amazon Luna can be installed via **Batocera Unofficial Add-Ons (BUA)**. To insta
 ## **🛠️ Troubleshooting**
 | Issue | Solution |
 |-------|---------|
-| Game not launching | Re-run the installer. If issues persist, ensure Luna is accessible in your region. |
+| Game not launching | Re-run the installer. If issues persist, check the troubleshooting guide. |
 | Lag or latency issues | Use a wired connection or lower streaming quality in settings. |
 | Controller not recognized | Ensure the controller is properly connected and configured. |
 | Account login issues | Verify Amazon credentials and check for account restrictions. |
