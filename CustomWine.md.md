@@ -1,6 +1,6 @@
 # **Custom Wine Add-On Guide**
 
-![Custom Wine](https://github.com/DTJW92/batocera-unofficial-addons/raw/main/wiki/customwine.png)
+![Custom Wine](https://github.com/DTJW92/batocera-unofficial-addons/raw/main/wiki/customwinemenu.png)
 
 **Custom Wine** is a menu that allows users to install and manage multiple versions of **Wine** on Batocera. This enables compatibility with a variety of Windows applications and games that may require different Wine versions for optimal performance.
 
