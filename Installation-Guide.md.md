@@ -1,6 +1,6 @@
 
 # Installation Guide
-
+![](https://github.com/DTJW92/batocera-unofficial-addons/raw/main/wiki/install.png)
 ## 📥 How to Install Add-Ons
 1. Ensure your device is connected to WiFi!
 2. Open Xterm or alternatively connect to your device via SSH.
