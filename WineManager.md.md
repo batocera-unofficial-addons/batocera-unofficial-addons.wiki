@@ -1,6 +1,6 @@
 # **WineManager Add-On Guide**
 
-![WineManager](https://github.com/Gr3gorywolf/batocera_wine_manager/raw/main/screenshots/winemanager_main.png)
+![WineManager](https://github.com/Gr3gorywolf/batocera_wine_manager/blob/main/assets/icons/art.png)
 
 **WineManager** is a graphical interface designed to simplify the management of Wine versions and Windows applications within Batocera. It allows users to install, configure, and manage Wine prefixes, making it easier to run Windows programs.
 
