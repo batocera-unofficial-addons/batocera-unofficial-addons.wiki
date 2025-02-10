@@ -23,6 +23,18 @@ This repository includes various add-ons to enhance your Batocera experience. Cl
 - [Xonotic](Xonotic.md)
 - [YARG](YARG.md)
 
+### 🪟 Windows Freeware
+- [Matilda Calista](MatildaCalista.md)
+- [Celeste](Celeste.md)
+- [Donkey Kong Advanced](DKA.md)
+- [Spelunky](Spelunky.md)
+- [Zelda 2 PC Remake](Z2.md)
+- [Zelda - Dungeons of Infinity](ZDOI.md)
+- [Space Quest 3D](SQ3D.md)
+- [Super Smash Flash 2](SSF2.md)
+- [TMNT Rescue Palooza](TMNTRP.md)
+- [Crash Bandicoot - Back In Time](CBBIT.md)
+
 ### 🕹️ Game Utilities
 - [Amazon Luna](Amazon-Luna.md)
 - [Chiaki](Chiaki.md)
