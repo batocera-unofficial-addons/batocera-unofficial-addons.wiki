@@ -1,5 +1,5 @@
 # Home
-
+![](https://github.com/DTJW92/batocera-unofficial-addons/raw/main/wiki/bua.png)
 ## 🛠️ Batocera Unofficial Add-Ons
 Welcome to the *Batocera Unofficial Add-Ons* wiki! This project provides additional features, themes, and software enhancements for [Batocera Linux](https://batocera.org/), an open-source retro gaming OS.
 
