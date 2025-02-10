@@ -24,7 +24,7 @@ This repository includes various add-ons to enhance your Batocera experience. Cl
 - [YARG](YARG.md)
 
 ### 🪟 Windows Freeware
-- [Matilda Calista](MatildaCalista.md)
+- [Madilta Calista](MadiltaCalista.md)
 - [Celeste](Celeste.md)
 - [Donkey Kong Advanced](DKA.md)
 - [Spelunky](Spelunky.md)
