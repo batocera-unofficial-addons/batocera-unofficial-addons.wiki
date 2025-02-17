@@ -76,9 +76,3 @@ This repository includes various add-ons to enhance your Batocera experience. Cl
 - [Vesktop](Vesktop.md)
 - [WineManager](WineManager.md)
 - [YouTube](YouTube.md)
-
-### 💻 Developer Tools
-- [CLI Tools](CLI-Tools.md)
-- [Conty](Conty.md)
-- [Nvidia Clocker](NvidiaClocker.md)
-- [Nvidia Patcher](NvidiaPatcher.md)
