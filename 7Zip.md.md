@@ -14,11 +14,12 @@
 ## **📂 How to Use**
 1. Navigate to **F1 Applications** in Batocera.
 2. Locate **7zip** and launch it.
-3. To extract a file:
+3. Navigate to Z: to access Batocera's file system.
+4. To extract a file:
    - Select the archive you want to extract.
    - Choose a destination folder.
    - Click **Extract** and wait for completion.
-4. To compress a file:
+5. To compress a file:
    - Select the files you want to archive.
    - Choose the compression format and settings.
    - Click **Create Archive**.
