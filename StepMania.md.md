@@ -20,7 +20,7 @@ StepMania can be installed via **Batocera Unofficial Add-Ons (BUA)**. To install
 ## **⚙️ Configuration**
 - **Controls**: Supports keyboard, gamepad, and dance pad setups.
 - **Graphics Settings**: Adjust resolution, frame rate, and visual effects.
-- **Custom Songs**: Add new songs by placing them in the `Songs` directory.
+- **Custom Songs**: Add new songs by placing them in the `Songs` directory. Make sure you put your songs in a subfolder or the game will not launch.
 - **Themes & Mods**: Customize StepMania with different themes and gameplay modifiers.
 
 ## **🛠️ Troubleshooting**
