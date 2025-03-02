@@ -43,4 +43,4 @@ This will display any errors or logs directly in the terminal, helping identify 
 - Restart Batocera after making any changes to ensure they take effect.
 
 ## Need More Help?
-If issues persist, visit the [[GitHub Issues Page](https://github.com/DTJW92/batocera-unofficial-addons/issues)](https://github.com/DTJW92/batocera-unofficial-addons/issues) or join the community on the [[Batocera Discord](https://discord.gg/batocera)](https://discord.gg/batocera).
+If issues persist, visit the [GitHub Issues Page](https://github.com/DTJW92/batocera-unofficial-addons/issues) or join the community on the [Batocera Unofficial Add-Ons Discord](https://discord.gg/Uc9BVbDH9e).
