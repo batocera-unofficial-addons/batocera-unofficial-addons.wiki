@@ -8,4 +8,4 @@
 4. Hit enter!
 5. Done. Enjoy!
 
-<iframe width="560" height="315" src="https://github.com/user-attachments/assets/5d769145-c179-42b2-bb4a-6c81acac145c" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://github.com/user-attachments/assets/5d769145-c179-42b2-bb4a-6c81acac145c
