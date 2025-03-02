@@ -92,9 +92,9 @@ Issues should be submitted in the [GitHub Issues section](https://github.com/DTJ
 
 ## **❓ Need Help?**
 If you're unsure about something, feel free to:
-- Check the [[Wiki](https://github.com/DTJW92/batocera-unofficial-addons/wiki)](https://github.com/DTJW92/batocera-unofficial-addons/wiki).
-- Open a discussion in [[GitHub Discussions](https://github.com/DTJW92/batocera-unofficial-addons/discussions)](https://github.com/DTJW92/batocera-unofficial-addons/discussions).
-- Ask in the Discord.
+- Check the [Wiki](https://github.com/DTJW92/batocera-unofficial-addons/wiki)](https://github.com/DTJW92/batocera-unofficial-addons/wiki).
+- Open a discussion in [GitHub Discussions](https://github.com/DTJW92/batocera-unofficial-addons/discussions)](https://github.com/DTJW92/batocera-unofficial-addons/discussions).
+- Ask in the [Batocera Unofficial Add-Ons Discord](https://discord.gg/Uc9BVbDH9e).
 
 ---
 
