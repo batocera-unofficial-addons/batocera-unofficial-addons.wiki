@@ -45,7 +45,6 @@ We strive to maintain a friendly and respectful community. Please follow these b
 For additional inquiries, reach out via:
 - **GitHub Issues:** For technical problems and development discussions.
 - **Discord:** For general questions and real-time chat.
-- **Email:** If necessary, email the maintainers for critical issues (listed on GitHub).
 
 Thank you for being a part of the Batocera Unofficial Addons community!
 
