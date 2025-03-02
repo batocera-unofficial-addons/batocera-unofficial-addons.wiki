@@ -35,7 +35,7 @@ If you experience issues with compatibility, consider the following steps:
 3. Review the logs for error messages (`/userdata/system/logs/`).
 4. Report issues on the [GitHub Issues Page](https://github.com/DTJW92/batocera-unofficial-addons/issues).
 
-For further assistance, visit our [Discord Community](https://discord.gg/your-server-link) or the [Batocera forums](https://forum.batocera.org/).
+For further assistance, visit our [Discord Community](https://discord.com/invite/Uc9BVbDH9e) or the [Batocera Wiki](https://wiki.batocera.org/), don't expect help from the official Batocera discord, they will flat out refuse to help you.
 
 ---
 _Last Updated: 2025-03-02_
